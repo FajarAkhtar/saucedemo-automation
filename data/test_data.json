@@ -1,0 +1,5 @@
+{
+  "users": {"standard": "standard_user", "locked": "locked_out_user"},
+  "products": ["sauce-labs-backpack", "sauce-labs-bike-light"],
+  "customer": {"first_name": "Test", "last_name": "User", "postal_code": "75500"}
+}
